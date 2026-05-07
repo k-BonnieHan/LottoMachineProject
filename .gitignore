@@ -1,0 +1,12 @@
+# Gradle 대용량 파일 제외
+gradle-8.5-bin.zip
+gradle-8.5-bin/
+
+# 빌드 결과물 제외
+build/
+.gradle/
+bin/
+
+# OS 설정 파일 제외
+.DS_Store
+Thumbs.db
